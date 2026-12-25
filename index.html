@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b1120">
+    <meta name="description" content="Ravi's cybersecurity portfolio: defensive security, SOC learning, Windows event log analysis, and security monitoring projects.">
+    <title>Ravi | Cybersecurity Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="nav shell" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Ravi home">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span>ravi<span class="brand-dot">.</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu">
+          <span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#labs">Labs</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#writeups">Write-ups</a>
+          <a href="#education">Education</a>
+          <a href="#resume">Resume</a>
+          <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section shell" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-pulse"></span> DEFENSIVE SECURITY · CONTINUOUSLY LEARNING</div>
+          <p class="hero-intro">Hi, I'm <span>Ravi.</span></p>
+          <h1>Securing Systems.<br>Understanding Threats.<br><span>Building a Safer</span><br><span>Digital World.</span></h1>
+          <p class="hero-summary">Aspiring Cybersecurity Professional <span class="divider">/</span> SOC Analyst Enthusiast <span class="divider">/</span> Blue Team Learner</p>
+          <p class="hero-detail">Interested in SOC operations, threat detection, and practical defensive security.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my projects <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#contact">Contact me <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-footnote"><span class="tiny-square"></span> Building practical skills, one investigation at a time.</div>
+        </div>
+        <div class="hero-visual" aria-label="Illustration of a security monitoring dashboard" role="img">
+          <div class="visual-orbit orbit-one"></div>
+          <div class="visual-orbit orbit-two"></div>
+          <div class="visual-grid"></div>
+          <div class="soc-window">
+            <div class="window-top">
+              <div class="window-dots"><i></i><i></i><i></i></div>
+              <span>SECURITY MONITOR</span>
+              <span class="window-live"><b></b> SIMULATED</span>
+            </div>
+            <div class="monitor-content">
+              <div class="monitor-heading">
+                <div><small>OVERVIEW</small><strong>Security telemetry</strong></div>
+                <span class="date-chip">LOCAL VIEW</span>
+              </div>
+              <div class="metric-row">
+                <div class="metric"><span>EVENTS</span><b>1,284</b><i>sample data</i></div>
+                <div class="metric"><span>ALERTS</span><b class="amber-text">06</b><i>sample data</i></div>
+                <div class="metric"><span>STATUS</span><b class="green-text">Monitoring</b><i>illustrative</i></div>
+              </div>
+              <div class="chart-card">
+                <div class="chart-title"><span>Event activity</span><span>Illustrative</span></div>
+                <div class="chart-bars" aria-hidden="true">
+                  <i style="--bar:32%"></i><i style="--bar:48%"></i><i style="--bar:38%"></i><i style="--bar:69%"></i><i style="--bar:47%"></i><i style="--bar:82%"></i><i style="--bar:58%"></i><i style="--bar:94%"></i><i style="--bar:62%"></i><i style="--bar:72%"></i><i style="--bar:46%"></i><i style="--bar:66%"></i><i style="--bar:54%"></i><i style="--bar:87%"></i><i style="--bar:61%"></i><i style="--bar:76%"></i>
+                </div>
+                <div class="chart-axis"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span></div>
+              </div>
+              <div class="event-list">
+                <div class="event-row"><span class="event-dot dot-red"></span><span>High-priority event</span><span class="event-type">REVIEW</span></div>
+                <div class="event-row"><span class="event-dot dot-amber"></span><span>Unusual activity</span><span class="event-type">TRIAGE</span></div>
+                <div class="event-row"><span class="event-dot dot-cyan"></span><span>Log source connected</span><span class="event-type">INFO</span></div>
+              </div>
+              <p class="visual-note">Illustrative interface · sample values only</p>
+            </div>
+          </div>
+          <span class="visual-corner corner-top"></span><span class="visual-corner corner-bottom"></span>
+        </div>
+        <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+      </section>
+
+      <section class="section section-border" id="about">
+        <div class="shell">
+          <div class="section-heading">
+            <div><p class="section-kicker">01 / THE PERSON BEHIND THE LOGS</p><h2>Security is a practice,<br><span>not just a destination.</span></h2></div>
+            <p class="heading-aside">Curiosity meets careful analysis.<br>That's where good defense begins.</p>
+          </div>
+          <div class="about-grid">
+            <div class="about-copy">
+              <p class="lead">I'm Ravi, an aspiring cybersecurity professional focused on understanding how systems behave—and how to help keep them safe.</p>
+              <p>I'm especially interested in security operations, monitoring, Windows event logs, threat analysis, and the practical work of defensive security. I enjoy learning how signals in system and network activity can support better-informed security decisions.</p>
+              <p>This portfolio is a working record of that learning: practical projects, hands-on exercises, and notes I can build on over time. I aim to approach each topic with curiosity, care, and a continuous-learning mindset.</p>
+              <a class="text-link" href="#projects">See what I'm working on <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="focus-card">
+              <div class="focus-card-head"><span class="focus-icon">◎</span><span>AREAS OF FOCUS</span><span class="focus-line"></span></div>
+              <ul class="focus-list">
+                <li><span class="focus-number">01</span><span>Security Operations</span><span class="focus-arrow">↗</span></li>
+                <li><span class="focus-number">02</span><span>Threat Detection</span><span class="focus-arrow">↗</span></li>
+                <li><span class="focus-number">03</span><span>Windows Event Analysis</span><span class="focus-arrow">↗</span></li>
+                <li><span class="focus-number">04</span><span>Defensive Security</span><span class="focus-arrow">↗</span></li>
+              </ul>
+              <div class="focus-footer"><span class="status-pulse"></span> LEARNING IN PUBLIC <span class="mono">· 2026</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-border" id="skills">
+        <div class="shell">
+          <div class="section-heading">
+            <div><p class="section-kicker">02 / TOOLKIT</p><h2>Skills &amp; fundamentals<span class="cyan">.</span></h2></div>
+            <p class="heading-aside">A growing foundation in security<br>concepts, systems, and tools.</p>
+          </div>
+          <div class="skills-grid">
+            <article class="skill-card"><div class="skill-card-top"><span class="skill-icon">⌁</span><span class="skill-index">01</span></div><h3>Security Operations</h3><div class="tag-list"><span>SOC Fundamentals</span><span>Security Monitoring</span><span>Log Analysis</span><span>Alert Analysis</span></div></article>
+            <article class="skill-card"><div class="skill-card-top"><span class="skill-icon">◈</span><span class="skill-index">02</span></div><h3>Cybersecurity</h3><div class="tag-list"><span>Threat Detection Fundamentals</span><span>Incident Response Fundamentals</span><span>Blue Team Security</span></div></article>
+            <article class="skill-card"><div class="skill-card-top"><span class="skill-icon">⌘</span><span class="skill-index">03</span></div><h3>Networking</h3><div class="tag-list"><span>TCP/IP</span><span>DNS</span><span>HTTP/HTTPS</span><span>Networking Fundamentals</span></div></article>
+            <article class="skill-card"><div class="skill-card-top"><span class="skill-icon">⟨⟩</span><span class="skill-index">04</span></div><h3>Programming</h3><div class="tag-list"><span>Python</span></div></article>
+            <article class="skill-card"><div class="skill-card-top"><span class="skill-icon">▣</span><span class="skill-index">05</span></div><h3>Operating Systems</h3><div class="tag-list"><span>Windows</span><span>Linux Fundamentals</span></div></article>
+            <article class="skill-card"><div class="skill-card-top"><span class="skill-icon">⌬</span><span class="skill-index">06</span></div><h3>Development Tools</h3><div class="tag-list"><span>Git</span><span>GitHub</span><span>Streamlit</span></div></article>
+          </div>
+          <p class="skills-note"><span class="note-mark">i</span> Skills are presented as learning areas, not proficiency ratings.</p>
+        </div>
+      </section>
+
+      <section class="section section-border projects-section" id="projects">
+        <div class="shell">
+          <div class="section-heading">
+            <div><p class="section-kicker">03 / SELECTED WORK</p><h2>Projects with a<br><span>defender's perspective.</span></h2></div>
+            <p class="heading-aside">Practical builds designed to explore<br>security monitoring and analysis.</p>
+          </div>
+          <article class="project-card">
+            <div class="project-info">
+              <div class="project-meta"><span class="project-label"><span></span> FEATURED PROJECT</span><span class="project-year">PYTHON · STREAMLIT</span></div>
+              <h3>SENTINEL SOC <span>— Windows Security Intelligence Platform</span></h3>
+              <p class="project-description">A Python-based security monitoring dashboard designed to collect, parse, classify, and visualize Windows event logs and generate basic security alerts.</p>
+              <p class="project-scope-label">FEATURES IN PROJECT BRIEF <span>VERIFY IMPLEMENTATION IN REPOSITORY</span></p>
+              <div class="project-features">
+                <span><i>•</i> Windows Event Log Collection</span><span><i>•</i> Event Log Parsing</span><span><i>•</i> Severity Classification</span><span><i>•</i> Basic Threat Alert Generation</span><span><i>•</i> Security Alert Management</span><span><i>•</i> Interactive Monitoring Dashboard</span>
+              </div>
+              <p class="planned-features"><strong>Planned features:</strong> Add items here when defined; none are specified yet.</p>
+              <div class="technology-list"><span>Python</span><span>Streamlit</span><span>Pandas</span><span>Plotly</span><span>PowerShell</span></div>
+              <div class="project-actions">
+                <a class="button button-primary" href="https://github.com/ravirajnaik07/Windows-SIEM-Dashboard" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true">↗</span></a>
+                <a class="button button-outline" href="https://github.com/ravirajnaik07/Windows-SIEM-Dashboard" target="_blank" rel="noopener noreferrer">GitHub repository <span aria-hidden="true">↗</span></a>
+              </div>
+              <p class="feature-disclaimer">Feature descriptions reflect the project overview; see the repository for implementation details and current status.</p>
+            </div>
+            <div class="project-preview" aria-label="Decorative project dashboard preview">
+              <div class="preview-bar"><span></span><span></span><span></span><b>SENTINEL / OVERVIEW</b><i>LOCAL PREVIEW</i></div>
+              <div class="preview-body">
+                <div class="preview-side"><div class="preview-logo">S<span>.</span></div><span class="side-active">▦</span><span>◷</span><span>⌘</span><span>⚙</span></div>
+                <div class="preview-main">
+                  <div class="preview-title"><span>Security Overview</span><small>DEMO MOCKUP</small></div>
+                  <div class="preview-stats"><div><small>TOTAL EVENTS</small><b>—</b></div><div><small>ALERTS</small><b class="amber-text">—</b></div></div>
+                  <div class="preview-graph"><div class="graph-label">EVENT ACTIVITY <span>NOT LIVE DATA</span></div><div class="graph-lines"><svg viewBox="0 0 400 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 68 C28 62 30 55 58 61 S98 30 128 46 S166 59 191 37 S234 48 260 27 S294 46 322 34 S360 12 400 19" fill="none" stroke="#06b6d4" stroke-width="2"/><path d="M0 68 C28 62 30 55 58 61 S98 30 128 46 S166 59 191 37 S234 48 260 27 S294 46 322 34 S360 12 400 19 V90 H0Z" fill="url(#chart-fill)" opacity=".18"/><defs><linearGradient id="chart-fill" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#06b6d4"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></linearGradient></defs></svg></div></div>
+                  <div class="preview-alert"><span class="alert-pip"></span><span>Dashboard preview</span><span>CONNECT DATA TO BEGIN</span></div>
+                </div>
+              </div>
+              <div class="preview-caption">PROJECT SCREENSHOT PLACEHOLDER</div>
+            </div>
+          </article>
+          <div class="future-projects">
+            <article class="future-card"><span class="future-index">PROJECT 02 / UPCOMING</span><div class="future-icon">⌁</div><h3>Threat Detection Lab</h3><p>A space for a future defensive detection project.</p><span class="future-status"><i></i> PLACEHOLDER</span></article>
+            <article class="future-card"><span class="future-index">PROJECT 03 / UPCOMING</span><div class="future-icon">◉</div><h3>Network Analysis Toolkit</h3><p>A space for a future network security project.</p><span class="future-status"><i></i> PLACEHOLDER</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-border" id="labs">
+        <div class="shell">
+          <div class="section-heading">
+            <div><p class="section-kicker">04 / PRACTICE &amp; EXPERIMENTATION</p><h2>Hands-on learning<span class="cyan">.</span></h2></div>
+            <p class="heading-aside">Lab records are intentionally left<br>as editable templates—not results.</p>
+          </div>
+          <div class="labs-grid">
+            <article class="lab-card"><div class="lab-top"><span class="lab-number">LAB / 01</span><span class="lab-status">TEMPLATE</span></div><h3>Windows Event Log Analysis</h3><dl><div><dt>Objective</dt><dd>Explore how Windows events can support system monitoring.</dd></div><div><dt>Environment</dt><dd>To be documented</dd></div><div><dt>Tools</dt><dd>To be documented</dd></div><div><dt>Procedure</dt><dd>Add a concise procedure summary.</dd></div><div><dt>Observations</dt><dd>Record observations after completing the lab.</dd></div><div><dt>Learning</dt><dd>Summarize learning outcomes here.</dd></div></dl></article>
+            <article class="lab-card"><div class="lab-top"><span class="lab-number">LAB / 02</span><span class="lab-status">TEMPLATE</span></div><h3>Linux Security Fundamentals</h3><dl><div><dt>Objective</dt><dd>Practice foundational Linux security concepts.</dd></div><div><dt>Environment</dt><dd>To be documented</dd></div><div><dt>Tools</dt><dd>To be documented</dd></div><div><dt>Procedure</dt><dd>Add a concise procedure summary.</dd></div><div><dt>Observations</dt><dd>Record observations after completing the lab.</dd></div><div><dt>Learning</dt><dd>Summarize learning outcomes here.</dd></div></dl></article>
+            <article class="lab-card"><div class="lab-top"><span class="lab-number">LAB / 03</span><span class="lab-status">TEMPLATE</span></div><h3>Network Traffic Analysis</h3><dl><div><dt>Objective</dt><dd>Build familiarity with network traffic analysis concepts.</dd></div><div><dt>Environment</dt><dd>To be documented</dd></div><div><dt>Tools</dt><dd>To be documented</dd></div><div><dt>Procedure</dt><dd>Add a concise procedure summary.</dd></div><div><dt>Observations</dt><dd>Record observations after completing the lab.</dd></div><div><dt>Learning</dt><dd>Summarize learning outcomes here.</dd></div></dl></article>
+            <article class="lab-card"><div class="lab-top"><span class="lab-number">LAB / 04</span><span class="lab-status">TEMPLATE</span></div><h3>Security Monitoring Exercises</h3><dl><div><dt>Objective</dt><dd>Practice foundational security monitoring workflows.</dd></div><div><dt>Environment</dt><dd>To be documented</dd></div><div><dt>Tools</dt><dd>To be documented</dd></div><div><dt>Procedure</dt><dd>Add a concise procedure summary.</dd></div><div><dt>Observations</dt><dd>Record observations after completing the lab.</dd></div><div><dt>Learning</dt><dd>Summarize learning outcomes here.</dd></div></dl></article>
+            <article class="lab-card"><div class="lab-top"><span class="lab-number">LAB / 05</span><span class="lab-status">TEMPLATE</span></div><h3>Basic Incident Investigation</h3><dl><div><dt>Objective</dt><dd>Learn a structured approach to an initial investigation.</dd></div><div><dt>Environment</dt><dd>To be documented</dd></div><div><dt>Tools</dt><dd>To be documented</dd></div><div><dt>Procedure</dt><dd>Add a concise procedure summary.</dd></div><div><dt>Observations</dt><dd>Record observations after completing the lab.</dd></div><div><dt>Learning</dt><dd>Summarize learning outcomes here.</dd></div></dl></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-border" id="certifications">
+        <div class="shell">
+          <div class="section-heading">
+            <div><p class="section-kicker">05 / CREDENTIALS</p><h2>Certifications &amp; training<span class="cyan">.</span></h2></div>
+            <p class="heading-aside">Only verified credentials belong here.<br>Update this section as you progress.</p>
+          </div>
+          <article class="credential-card">
+            <div class="credential-icon">◇</div><div class="credential-main"><span class="credential-type">CERTIFICATION / TRAINING</span><h3>Certification Name</h3><p>Issuing Organization <span>·</span> Completion Date</p><span class="credential-url">Credential URL: add link when available</span></div><span class="credential-status"><i></i> IN PROGRESS / EDITABLE</span>
+          </article>
+          <p class="credential-note">Editable template. No credentials have been listed or claimed.</p>
+        </div>
+      </section>
+
+      <section class="section section-border" id="writeups">
+        <div class="shell">
+          <div class="section-heading">
+            <div><p class="section-kicker">06 / NOTES FROM THE FIELD</p><h2>Write-ups &amp; learning notes<span class="cyan">.</span></h2></div>
+            <p class="heading-aside">Knowledge grows when it's shared.<br>Draft topics for future articles.</p>
+          </div>
+          <div class="articles-grid">
+            <article class="article-card"><div class="article-top"><span>SIEM</span><span>DATE: TO BE ADDED</span></div><h3>Understanding SIEM</h3><p>A starting point for exploring how SIEM platforms collect and help analyze security data.</p><button class="read-more" type="button" disabled aria-label="Read more about Understanding SIEM (not published)">Read more <span>↗</span></button></article>
+            <article class="article-card"><div class="article-top"><span>WINDOWS</span><span>DATE: TO BE ADDED</span></div><h3>Windows Event Log Analysis</h3><p>Notes on the role of event logs in understanding system activity and investigations.</p><button class="read-more" type="button" disabled aria-label="Read more about Windows Event Log Analysis (not published)">Read more <span>↗</span></button></article>
+            <article class="article-card"><div class="article-top"><span>SOC</span><span>DATE: TO BE ADDED</span></div><h3>Introduction to SOC Operations</h3><p>An introductory look at monitoring, triage, and the day-to-day work of a SOC.</p><button class="read-more" type="button" disabled aria-label="Read more about Introduction to SOC Operations (not published)">Read more <span>↗</span></button></article>
+            <article class="article-card"><div class="article-top"><span>THREAT AWARENESS</span><span>DATE: TO BE ADDED</span></div><h3>Understanding Phishing Attacks</h3><p>A planned explainer on common phishing concepts and defensive awareness.</p><button class="read-more" type="button" disabled aria-label="Read more about Understanding Phishing Attacks (not published)">Read more <span>↗</span></button></article>
+            <article class="article-card"><div class="article-top"><span>NETWORKING</span><span>DATE: TO BE ADDED</span></div><h3>Network Security Fundamentals</h3><p>Learning notes on the foundational ideas that support a more secure network.</p><button class="read-more" type="button" disabled aria-label="Read more about Network Security Fundamentals (not published)">Read more <span>↗</span></button></article>
+            <article class="article-card"><div class="article-top"><span>INCIDENT RESPONSE</span><span>DATE: TO BE ADDED</span></div><h3>Introduction to Incident Response</h3><p>A future overview of incident response concepts and a structured response lifecycle.</p><button class="read-more" type="button" disabled aria-label="Read more about Introduction to Incident Response (not published)">Read more <span>↗</span></button></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-border" id="education">
+        <div class="shell">
+          <div class="section-heading">
+            <div><p class="section-kicker">07 / LEARNING JOURNEY</p><h2>Education &amp; interests<span class="cyan">.</span></h2></div>
+            <p class="heading-aside">Personal details are yours to add.<br>No academic claims are assumed.</p>
+          </div>
+          <div class="education-panel">
+            <div class="education-heading"><span class="education-icon">▤</span><div><span>EDUCATION RECORD</span><h3>Academic background</h3></div><span class="edit-badge">EDITABLE TEMPLATE</span></div>
+            <div class="education-fields"><div><small>INSTITUTION</small><p>Add institution</p></div><div><small>CURRENT EDUCATION</small><p>Add current education</p></div><div><small>RELEVANT SUBJECTS</small><p>Add relevant subjects</p></div><div><small>LEARNING INTERESTS</small><p>Security operations · Threat detection · Defensive security</p></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-border" id="resume">
+        <div class="shell resume-wrap">
+          <div class="resume-copy"><p class="section-kicker">08 / TAKE A CLOSER LOOK</p><h2>Resume<span class="cyan">.</span></h2><p>A concise overview of my current learning journey, practical work, and experience will be available here.</p><div class="resume-path"><span>FILE PATH</span><code>assets/Ravi-Resume.pdf</code><span class="path-status">NOT CONFIGURED</span></div><button class="button button-primary" id="resume-download" type="button">Download resume <span aria-hidden="true">↓</span></button><p class="resume-hint" id="resume-message" aria-live="polite">Add your resume PDF at the path above to enable download.</p></div>
+          <div class="resume-preview" aria-label="Resume preview placeholder"><div class="paper-sheet"><div class="paper-mark">R.</div><div class="paper-rule rule-wide"></div><div class="paper-rule rule-mid"></div><div class="paper-label"></div><div class="paper-rule"></div><div class="paper-rule rule-mid"></div><div class="paper-label"></div><div class="paper-cols"><div><i></i><i></i><i></i></div><div><i></i><i></i></div></div><div class="paper-watermark">RESUME<br>PREVIEW</div></div><span class="preview-tag">PREVIEW PLACEHOLDER</span></div>
+        </div>
+      </section>
+
+      <section class="section section-border contact-section" id="contact">
+        <div class="shell">
+          <div class="section-heading">
+            <div><p class="section-kicker">09 / OPEN CHANNEL</p><h2>Let's connect<span class="cyan">.</span></h2></div>
+            <p class="heading-aside">Have a question, idea, or learning resource<br>to share? I'd be glad to hear from you.</p>
+          </div>
+          <div class="contact-grid">
+            <div class="contact-copy"><p class="lead">Good conversations make<br>the security community stronger.</p><p>Reach out about defensive security, projects, or learning opportunities. Contact details can be updated here when ready.</p>
+              <div class="contact-method"><span class="method-icon">@</span><span><small>EMAIL</small><b class="editable-email">Add your email address</b></span><span class="method-pending">TO ADD</span></div>
+              <a class="contact-method" href="https://github.com/ravirajnaik07" target="_blank" rel="noopener noreferrer"><span class="method-icon">⌘</span><span><small>GITHUB</small><b>github.com/ravirajnaik07</b></span><span class="method-arrow">↗</span></a>
+              <div class="contact-method"><span class="method-icon">in</span><span><small>LINKEDIN</small><b>Add LinkedIn profile URL</b></span><span class="method-pending">TO ADD</span></div>
+            </div>
+            <form class="contact-form" id="contact-form">
+              <div class="form-heading"><span>MESSAGE FORM</span><span class="form-lock">NO AUTO-SEND</span></div>
+              <div class="form-row"><label>Name<input name="name" autocomplete="name" placeholder="Your name" required></label><label>Email<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label></div>
+              <label>Subject<input name="subject" placeholder="What would you like to discuss?" required></label>
+              <label>Message<textarea name="message" rows="4" placeholder="Write your message..." required></textarea></label>
+              <button class="button button-primary form-submit" type="submit">Send message <span aria-hidden="true">↗</span></button>
+              <p class="form-disclaimer">Sending requires an email address configured in script.js or a backend service. With an email address configured, this page opens a draft in your email app; you review and send it there.</p>
+              <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-main">
+        <div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">R</span><span>ravi<span class="brand-dot">.</span></span></a><p>Learning to protect what matters.<br>Focused on a safer digital world.</p></div>
+        <div class="footer-nav"><span>EXPLORE</span><a href="#about">About</a><a href="#projects">Projects</a><a href="#labs">Labs</a><a href="#writeups">Write-ups</a></div>
+        <div class="footer-nav"><span>ELSEWHERE</span><a href="https://github.com/ravirajnaik07" target="_blank" rel="noopener noreferrer">GitHub ↗</a><span class="footer-muted">LinkedIn · add profile</span><a href="#contact">Get in touch ↗</a></div>
+        <a class="back-top" href="#home"><span>↑</span> BACK TO TOP</a>
+      </div>
+      <div class="shell footer-bottom"><span>© <span id="current-year">2026</span> Ravi. All rights reserved.</span><span>ASPIRING CYBERSECURITY PROFESSIONAL <i></i> BLUE TEAM LEARNER</span></div>
+    </footer>
+  </body>
+</html>
